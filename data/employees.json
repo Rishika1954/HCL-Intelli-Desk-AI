@@ -1,0 +1,213 @@
+{
+  "notice": "Entirely fictional sample data for demonstration. Not real HCL employees.",
+  "employees": [
+    {
+      "id": "EMP001",
+      "name": "Aarav Mehta",
+      "department": "Technology",
+      "designation": "Engineering Manager",
+      "email": "aarav.mehta@example.com",
+      "location": "Gurugram"
+    },
+    {
+      "id": "EMP002",
+      "name": "Isha Verma",
+      "department": "Technology",
+      "designation": "Senior Software Engineer",
+      "email": "isha.verma@example.com",
+      "location": "Noida"
+    },
+    {
+      "id": "EMP003",
+      "name": "Rohan Iyer",
+      "department": "Technology",
+      "designation": "Cloud Architect",
+      "email": "rohan.iyer@example.com",
+      "location": "Bengaluru"
+    },
+    {
+      "id": "EMP004",
+      "name": "Neha Kulkarni",
+      "department": "Technology",
+      "designation": "QA Lead",
+      "email": "neha.kulkarni@example.com",
+      "location": "Pune"
+    },
+    {
+      "id": "EMP005",
+      "name": "Kabir Sinha",
+      "department": "Technology",
+      "designation": "DevOps Engineer",
+      "email": "kabir.sinha@example.com",
+      "location": "Hyderabad"
+    },
+    {
+      "id": "EMP006",
+      "name": "Tanvi Joshi",
+      "department": "Technology",
+      "designation": "Data Engineer",
+      "email": "tanvi.joshi@example.com",
+      "location": "Bengaluru"
+    },
+    {
+      "id": "EMP007",
+      "name": "Meera Nair",
+      "department": "Risk & Compliance",
+      "designation": "Compliance Officer",
+      "email": "meera.nair@example.com",
+      "location": "Mumbai"
+    },
+    {
+      "id": "EMP008",
+      "name": "Arjun Bhatia",
+      "department": "Risk & Compliance",
+      "designation": "Risk Analyst",
+      "email": "arjun.bhatia@example.com",
+      "location": "Gurugram"
+    },
+    {
+      "id": "EMP009",
+      "name": "Sana Qureshi",
+      "department": "Risk & Compliance",
+      "designation": "Internal Auditor",
+      "email": "sana.qureshi@example.com",
+      "location": "Mumbai"
+    },
+    {
+      "id": "EMP010",
+      "name": "Vikram Rao",
+      "department": "Risk & Compliance",
+      "designation": "Ethics Programme Lead",
+      "email": "vikram.rao@example.com",
+      "location": "Noida"
+    },
+    {
+      "id": "EMP011",
+      "name": "Priya Menon",
+      "department": "Human Capital",
+      "designation": "HR Business Partner",
+      "email": "priya.menon@example.com",
+      "location": "Noida"
+    },
+    {
+      "id": "EMP012",
+      "name": "Dev Malhotra",
+      "department": "Human Capital",
+      "designation": "Talent Acquisition Lead",
+      "email": "dev.malhotra@example.com",
+      "location": "Gurugram"
+    },
+    {
+      "id": "EMP013",
+      "name": "Ananya Das",
+      "department": "Human Capital",
+      "designation": "Learning & Development Manager",
+      "email": "ananya.das@example.com",
+      "location": "Chennai"
+    },
+    {
+      "id": "EMP014",
+      "name": "Harsh Vora",
+      "department": "Human Capital",
+      "designation": "HR Operations Analyst",
+      "email": "harsh.vora@example.com",
+      "location": "Pune"
+    },
+    {
+      "id": "EMP015",
+      "name": "Rhea Kapoor",
+      "department": "Wealth Management",
+      "designation": "Portfolio Manager",
+      "email": "rhea.kapoor@example.com",
+      "location": "Mumbai"
+    },
+    {
+      "id": "EMP016",
+      "name": "Samar Gill",
+      "department": "Wealth Management",
+      "designation": "Relationship Manager",
+      "email": "samar.gill@example.com",
+      "location": "Gurugram"
+    },
+    {
+      "id": "EMP017",
+      "name": "Divya Pillai",
+      "department": "Wealth Management",
+      "designation": "Investment Analyst",
+      "email": "divya.pillai@example.com",
+      "location": "Chennai"
+    },
+    {
+      "id": "EMP018",
+      "name": "Kunal Shah",
+      "department": "Advisory",
+      "designation": "Senior Consultant",
+      "email": "kunal.shah@example.com",
+      "location": "Mumbai"
+    },
+    {
+      "id": "EMP019",
+      "name": "Aditi Rao",
+      "department": "Advisory",
+      "designation": "Strategy Associate",
+      "email": "aditi.rao@example.com",
+      "location": "Bengaluru"
+    },
+    {
+      "id": "EMP020",
+      "name": "Mihir Desai",
+      "department": "Advisory",
+      "designation": "Advisory Director",
+      "email": "mihir.desai@example.com",
+      "location": "Gurugram"
+    },
+    {
+      "id": "EMP021",
+      "name": "Lakshmi Reddy",
+      "department": "Finance & Operations",
+      "designation": "Finance Controller",
+      "email": "lakshmi.reddy@example.com",
+      "location": "Hyderabad"
+    },
+    {
+      "id": "EMP022",
+      "name": "Nikhil Bose",
+      "department": "Finance & Operations",
+      "designation": "Accounts Manager",
+      "email": "nikhil.bose@example.com",
+      "location": "Noida"
+    },
+    {
+      "id": "EMP023",
+      "name": "Zoya Khan",
+      "department": "Finance & Operations",
+      "designation": "Operations Analyst",
+      "email": "zoya.khan@example.com",
+      "location": "Pune"
+    },
+    {
+      "id": "EMP024",
+      "name": "Yash Agarwal",
+      "department": "Finance & Operations",
+      "designation": "Procurement Specialist",
+      "email": "yash.agarwal@example.com",
+      "location": "Gurugram"
+    },
+    {
+      "id": "EMP025",
+      "name": "Sunita Rathore",
+      "department": "Leadership",
+      "designation": "Chief Operating Officer",
+      "email": "sunita.rathore@example.com",
+      "location": "Gurugram"
+    },
+    {
+      "id": "EMP026",
+      "name": "Ravi Chandran",
+      "department": "Leadership",
+      "designation": "Chief Technology Officer",
+      "email": "ravi.chandran@example.com",
+      "location": "Bengaluru"
+    }
+  ]
+}
